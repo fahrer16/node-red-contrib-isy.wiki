@@ -21,7 +21,7 @@
 14. The debug log will start filling up quick.  You can stop populating it by clicking the green button the right of the debug node.
 
 
-The websocket node has a lot of info, but it would be difficult to work with by itself.  So there are additional nodes corresponding to objects in the ISY to make it easier.  See the next Wiki entry for creating a device node.
+The websocket node has a lot of info, but it would be difficult to work with by itself.  So there are additional nodes corresponding to objects in the ISY to make it easier.  See the [next Wiki entry for creating a device node](https://github.com/fahrer16/node-red-contrib-isy/wiki/Device-Node-Example).
  
 
 
